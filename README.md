@@ -2,7 +2,7 @@
 
 Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on exciting software projects.
+- 🔭 I’m currently working on exciting software projects here they are https://effective-space-palm-tree-wrqrg7wg946w369j-8000.app.github.dev/Website/website-cv.html
 - 🌱 I’m currently learning advanced Python and cloud technologies.
 - 👯 I’m looking to collaborate on open-source and innovative tech solutions.
 - 🤔 I’m looking for help with DevOps best practices.
